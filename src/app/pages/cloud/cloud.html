@@ -1,0 +1,86 @@
+
+
+<!-- cloud.component.html -->
+
+<style>
+  body {
+    padding-top: 70px;
+    font-family: Arial, sans-serif;
+  }
+
+  h1 {
+    font-weight: 700;
+    color: #1d18c5;
+    margin-top: 20px;
+  }
+
+  p {
+    padding: 15px;
+    text-align: justify;
+    font-size: 16px;
+  }
+
+  .card-link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  }
+
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 24px;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+</style>
+
+<div class="container">
+
+  <h1 class="text-center">CLOUD SERVICES</h1>
+
+  <p>
+    Cloud services provide computing resources like storage, servers, and software over the internet.
+    They allow users to access and use these resources anytime without managing physical hardware.
+    They reduce cost and improve scalability because you only pay for what you use.
+    Cloud services also enable easy data backup, sharing, and remote access.
+  </p>
+
+  <div class="row mt-4">
+
+    <!-- Card 1: Cloud Models -->
+    <div class="col-md-6 mb-3">
+      <a routerLink="/cloud-models" class="card-link">
+        <div class="card h-100 shadow-sm">
+          <img src="https://sam-solutions.us/wp-content/uploads/What-Is-a-Cloud-Deployment-Model_.png"
+               class="card-img-top" alt="Cloud Models">
+          <div class="card-body">
+            <h5 class="card-title">Models</h5>
+            <p class="card-text">Cloud service models include IaaS, PaaS, and SaaS.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Card 2: Cloud World Wide -->
+    <div class="col-md-6 mb-3">
+      <a routerLink="/cloud-world" class="card-link">
+        <div class="card h-100 shadow-sm">
+          <img src="https://wp.kntu.ac.ir/yaeghoobi/images/portfolio/gallery/Cloud1.jpg"
+               class="card-img-top" alt="Cloud Worldwide">
+          <div class="card-body">
+            <h5 class="card-title">World Wide</h5>
+            <p class="card-text">Cloud services connect the whole world.</p>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
